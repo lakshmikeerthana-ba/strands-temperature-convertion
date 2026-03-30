@@ -1,0 +1,10 @@
+{
+  "name": "aws-temp-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP server calling AWS Lambda through API Gateway",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.3.1",
+    "node-fetch": "^3.3.2"
+  }
+}

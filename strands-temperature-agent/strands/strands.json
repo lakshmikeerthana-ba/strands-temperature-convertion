@@ -1,0 +1,13 @@
+{
+  "agents": {
+    "temperature_agent": {
+      "name": "AWS Temperature Converter Agent",
+      "mcpServers": {
+        "aws-mcp": {
+          "command": "node",
+          "args": ["mcp-server/index.js"]
+        }
+      }
+    }
+  }
+}
